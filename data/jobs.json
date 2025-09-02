@@ -1,0 +1,30 @@
+[
+  {
+    "title": "Backend Developer",
+    "company_type": "Tech Startup",
+    "required_skills": ["Java", "Spring Boot", "MySQL"],
+    "preferred_skills": ["AWS", "Docker"],
+    "salary_range": "4000-6000만원"
+  },
+  {
+    "title": "Frontend Developer",
+    "company_type": "E-commerce",
+    "required_skills": ["JavaScript", "React"],
+    "preferred_skills": ["TypeScript", "Next.js"],
+    "salary_range": "3500-5500만원"
+  },
+  {
+    "title": "Data Engineer",
+    "company_type": "Analytics",
+    "required_skills": ["Python", "Apache Spark", "PostgreSQL"],
+    "preferred_skills": ["Hadoop", "Airflow"],
+    "salary_range": "5500-7500만원"
+  },
+  {
+    "title": "Machine Learning Engineer",
+    "company_type": "AI Startup",
+    "required_skills": ["Python", "TensorFlow", "PyTorch"],
+    "preferred_skills": ["Docker", "AWS"],
+    "salary_range": "6000-9000만원"
+  }
+]

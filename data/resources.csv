@@ -1,0 +1,11 @@
+title,type,url,level,covers
+Java 기초부터 스프링까지,Course,https://example.com/java-spring,Intermediate,Java;Spring Boot
+Python으로 배우는 데이터 처리,Course,https://example.com/python-data,Beginner,Python
+Docker & Kubernetes 실전,Course,https://example.com/docker-k8s,Advanced,Docker;Kubernetes
+React로 만드는 웹앱,Course,https://example.com/react,Intermediate,React
+Kafka 실무 입문,Course,https://example.com/kafka,Intermediate,Kafka
+Airflow로 데이터 파이프라인 설계,Course,https://example.com/airflow,Intermediate,Airflow;Apache Spark
+Serverless 아키텍처 이해,Course,https://example.com/serverless,Intermediate,Serverless
+Selenium 가이드,Doc,https://www.selenium.dev/documentation/,,Selenium
+GraphQL 공식 문서,Doc,https://graphql.org,,GraphQL
+Neo4j 가이드,Doc,https://neo4j.com/docs/,,Neo4j

@@ -1,0 +1,33 @@
+name,category,difficulty
+Java,Programming Language,Medium
+Python,Programming Language,Easy
+JavaScript,Programming Language,Easy
+TypeScript,Programming Language,Medium
+Go,Programming Language,Medium
+Kotlin,Programming Language,Medium
+Swift,Programming Language,Medium
+Rust,Programming Language,Hard
+Spring Boot,Backend Framework,Medium
+Django,Backend Framework,Medium
+Node.js,Backend Runtime,Easy
+React,Frontend Framework,Medium
+Next.js,Frontend Framework,Medium
+AWS,Cloud Platform,Hard
+GCP,Cloud Platform,Hard
+Docker,DevOps,Medium
+Kubernetes,DevOps,Hard
+MySQL,Database,Easy
+PostgreSQL,Database,Medium
+MongoDB,Database,Medium
+Redis,Database,Medium
+Neo4j,Graph Database,Hard
+Apache Spark,Big Data,Hard
+Hadoop,Big Data,Hard
+TensorFlow,ML Framework,Hard
+PyTorch,ML Framework,Hard
+Kafka,Messaging,Medium
+Airflow,Workflow Orchestration,Medium
+Serverless,Cloud Pattern,Medium
+Selenium,Testing,Medium
+GitHub Actions,CI/CD,Easy
+GitHub,VCS,Easy

@@ -1,0 +1,36 @@
+from,to,rel_type,strength
+Java,Spring Boot,PREREQUISITE_FOR,High
+Python,Django,PREREQUISITE_FOR,High
+JavaScript,React,PREREQUISITE_FOR,High
+JavaScript,TypeScript,PREREQUISITE_FOR,Medium
+React,Next.js,PREREQUISITE_FOR,Medium
+TypeScript,Next.js,PREREQUISITE_FOR,Medium
+Node.js,GraphQL,COMMONLY_USED_WITH,High
+REST,GraphQL,ALTERNATIVE_TO,Medium
+Spring Boot,AWS,COMMONLY_USED_WITH,High
+Spring Boot,Docker,COMMONLY_USED_WITH,Medium
+Django,PostgreSQL,COMMONLY_USED_WITH,Medium
+Docker,Kubernetes,PREREQUISITE_FOR,High
+Terraform,AWS,COMMONLY_USED_WITH,High
+Kubernetes,Prometheus,COMMONLY_USED_WITH,High
+Prometheus,Elasticsearch,COMMONLY_USED_WITH,Medium
+MySQL,PostgreSQL,PREREQUISITE_FOR,Medium
+MongoDB,PostgreSQL,ALTERNATIVE_TO,Medium
+Redis,Spring Boot,COMMONLY_USED_WITH,High
+Apache Spark,Hadoop,COMMONLY_USED_WITH,High
+Python,PyTorch,COMMONLY_USED_WITH,High
+Python,TensorFlow,COMMONLY_USED_WITH,High
+Kotlin,Flutter,PREREQUISITE_FOR,High
+Swift,Flutter,PREREQUISITE_FOR,High
+Go,Docker,COMMONLY_USED_WITH,Medium
+Neo4j,Python,COMMONLY_USED_WITH,Medium
+Kafka,Apache Spark,COMMONLY_USED_WITH,High
+Kafka,Kubernetes,COMMONLY_USED_WITH,Medium
+RabbitMQ,Node.js,COMMONLY_USED_WITH,Medium
+RabbitMQ,Java,COMMONLY_USED_WITH,Medium
+Airflow,Apache Spark,COMMONLY_USED_WITH,High
+Airflow,Hadoop,COMMONLY_USED_WITH,Medium
+Airflow,Apache Spark,PREREQUISITE_FOR,Medium
+Selenium,Frontend,COMMONLY_USED_WITH,High
+GitHub Actions,GitHub,COMMONLY_USED_WITH,High
+Serverless,AWS,COMMONLY_USED_WITH,Medium

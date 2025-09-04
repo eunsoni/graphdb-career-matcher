@@ -35,6 +35,8 @@ docker run --name neo4j -p 7474:7474 -p 7687:7687 -e NEO4J_AUTH=neo4j/password -
 ```
 - Neo4j 브라우저: http://localhost:7474 (ID: neo4j / PW: password)
 
+<img width="3416" height="1886" alt="image" src="https://github.com/user-attachments/assets/52dfd0f4-5d4d-4c92-b8f7-0201624a4e12" />
+
 ## 3. 샘플 데이터 적재
 
 - `load_data.py`는 별도의 데이터 적재/백업/마이그레이션 용도로 사용할 수 있습니다.
@@ -95,6 +97,9 @@ python3 main.py
 - 두 방법 모두 기존 데이터를 삭제하고 새로 적재합니다. (idempotent)
 - load_data.py와 /setup의 데이터 구조/내용이 다를 수 있으니 목적에 따라 선택하세요.
 - 둘 중 하나만 사용해도 충분하며, 둘 다 실행하면 마지막 실행된 쪽의 데이터만 남습니다.
+
+  <img width="1682" height="944" alt="image" src="https://github.com/user-attachments/assets/d52400ca-8cf9-4309-879d-437721530f03" />
+
 
 ## 6. 문제 해결
 - Neo4j 접속 오류: 도커 로그 확인 (`docker logs neo4j`)
@@ -225,7 +230,7 @@ python3 main.py
   ```json
   {"message": "API 정상 동작"}
   ```
+<img width="1310" height="708" alt="image" src="https://github.com/user-attachments/assets/9403c65d-dda2-40f9-9ec6-279ceed0d1a5" />
 
 ---
-레포지토리명: graphDB-career-matcher
 문의/확장 요청은 언제든 환영합니다!
